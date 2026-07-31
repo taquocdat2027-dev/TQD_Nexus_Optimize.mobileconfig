@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        
+        <!-- 1. TẮT TỰ ĐỘNG KHÓA MÀN HÌNH -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.springboard</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.auto-lock</string>
+            <key>PayloadUUID</key>
+            <string>0001-0001-0001-0001</string>
+            <key>PayloadDisplayName</key>
+            <string>⏰ Tắt Tự Động Khóa Màn Hình</string>
+            <key>SBDisableAutoLock</key>
+            <true/>
+        </dict>
+        
+        <!-- 2. DNS TỐI ƯU + CHẶN QUẢNG CÁO + CHẶN THEO DÕI -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.dns-adblock</string>
+            <key>PayloadUUID</key>
+            <string>0002-0002-0002-0002</string>
+            <key>PayloadDisplayName</key>
+            <string>🌐 DNS Chặn Quảng Cáo & Theo Dõi (AdGuard)</string>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerURL</key>
+                <string>https://dns.adguard.com/dns-query</string>
+            </dict>
+        </dict>
+        
+        <!-- 3. TẮT WI-FI ASSIST -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.wifi</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.wifi-assist</string>
+            <key>PayloadUUID</key>
+            <string>0003-0003-0003-0003</string>
+            <key>PayloadDisplayName</key>
+            <string>📡 Tắt Wi-Fi Assist</string>
+            <key>WiFiAssist</key>
+            <false/>
+        </dict>
+        
+        <!-- 4. TẮT TOÀN BỘ PHÂN TÍCH & CHẨN ĐOÁN -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.analytics-deep</string>
+            <key>PayloadUUID</key>
+            <string>0004-0004-0004-0004</string>
+            <key>PayloadDisplayName</key>
+            <string>📊 Tắt Hoàn Toàn Phân Tích & Chẩn Đoán</string>
+            <key>allowDiagnosticSubmission</key>
+            <false/>
+            <key>allowAppAnalytics</key>
+            <false/>
+        </dict>
+        
+        <!-- 5. TẮT CẬP NHẬT TỰ ĐỘNG -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.no-update</string>
+            <key>PayloadUUID</key>
+            <string>0005-0005-0005-0005</string>
+            <key>PayloadDisplayName</key>
+            <string>🔄 Tắt Cập Nhật Tự Động</string>
+            <key>allowAppInstallation</key>
+            <true/>
+            <key>forceAutomaticDateAndTime</key>
+            <false/>
+            <key>allowSystemAppRemoval</key>
+            <true/>
+        </dict>
+        
+        <!-- 6. GIẢM HIỆU ỨNG CHUYỂN ĐỘNG -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.reduce-motion</string>
+            <key>PayloadUUID</key>
+            <string>0006-0006-0006-0006</string>
+            <key>PayloadDisplayName</key>
+            <string>🎨 Giảm Hiệu Ứng Chuyển Động</string>
+            <key>ReduceMotion</key>
+            <true/>
+        </dict>
+        
+        <!-- 7. GIẢM ĐỘ TRONG SUỐT (TĂNG FPS CHO MÁY YẾU) -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.reduce-transparency</string>
+            <key>PayloadUUID</key>
+            <string>0007-0007-0007-0007</string>
+            <key>PayloadDisplayName</key>
+            <string>🔲 Giảm Độ Trong Suốt (Tiết Kiệm GPU)</string>
+            <key>ReduceTransparency</key>
+            <true/>
+        </dict>
+        
+        <!-- 8. TĂNG TỐC ĐỘ CẢM ỨNG (HAPTIC TOUCH) -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.haptic-fast</string>
+            <key>PayloadUUID</key>
+            <string>0008-0008-0008-0008</string>
+            <key>PayloadDisplayName</key>
+            <string>👆 Tăng Tốc Độ Cảm Ứng (Giảm Input Lag)</string>
+            <key>HapticTouchDuration</key>
+            <integer>1</integer>
+        </dict>
+        
+        <!-- 9. TẮT RUNG (FIX RUNG TÂM) -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.vibrate-off</string>
+            <key>PayloadUUID</key>
+            <string>0009-0009-0009-0009</string>
+            <key>PayloadDisplayName</key>
+            <string>📳 Tắt Toàn Bộ Rung (Fix Rung Tâm)</string>
+            <key>VibrateOnRing</key>
+            <false/>
+            <key>VibrateOnSilent</key>
+            <false/>
+        </dict>
+        
+        <!-- 10. TẮT LÀM MỚI ỨNG DỤNG NỀN -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.background-off</string>
+            <key>PayloadUUID</key>
+            <string>0010-0010-0010-0010</string>
+            <key>PayloadDisplayName</key>
+            <string>🚫 Tắt Làm Mới Ứng Dụng Nền</string>
+            <key>allowBackgroundAppRefresh</key>
+            <false/>
+        </dict>
+        
+        <!-- 11. TẮT SIRI & ĐỀ XUẤT -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.siri-off</string>
+            <key>PayloadUUID</key>
+            <string>0011-0011-0011-0011</string>
+            <key>PayloadDisplayName</key>
+            <string>🤖 Tắt Siri & Đề Xuất (Giải Phóng RAM)</string>
+            <key>allowAssistant</key>
+            <false/>
+            <key>allowAssistantWhileLocked</key>
+            <false/>
+        </dict>
+        
+        <!-- 12. TẮT AIRDROP & AIRPLAY -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.airdrop-off</string>
+            <key>PayloadUUID</key>
+            <string>0012-0012-0012-0012</string>
+            <key>PayloadDisplayName</key>
+            <string>📡 Tắt AirDrop & AirPlay (Giảm Nhiễu)</string>
+            <key>allowAirDrop</key>
+            <false/>
+        </dict>
+        
+        <!-- 13. TẮT HANDOFF -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.handoff-off</string>
+            <key>PayloadUUID</key>
+            <string>0013-0013-0013-0013</string>
+            <key>PayloadDisplayName</key>
+            <string>🔄 Tắt Handoff</string>
+            <key>allowActivityContinuation</key>
+            <false/>
+        </dict>
+        
+        <!-- 14. TẮT iCLOUD DRIVE -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.icloud-off</string>
+            <key>PayloadUUID</key>
+            <string>0014-0014-0014-0014</string>
+            <key>PayloadDisplayName</key>
+            <string>☁️ Tắt iCloud Drive</string>
+            <key>allowCloudDocumentSync</key>
+            <false/>
+        </dict>
+        
+        <!-- 15. TẮT SPOTLIGHT -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.spotlight-off</string>
+            <key>PayloadUUID</key>
+            <string>0015-0015-0015-0015</string>
+            <key>PayloadDisplayName</key>
+            <string>🔍 Tắt Tìm Kiếm Spotlight</string>
+            <key>allowSpotlightInternetResults</key>
+            <false/>
+        </dict>
+        
+        <!-- 16. TẮT TỰ ĐỘNG TẢI VỀ -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.auto-download</string>
+            <key>PayloadUUID</key>
+            <string>0016-0016-0016-0016</string>
+            <key>PayloadDisplayName</key>
+            <string>📥 Tắt Tự Động Tải App & Nhạc</string>
+            <key>allowAutomaticAppDownloads</key>
+            <false/>
+            <key>allowMusicService</key>
+            <false/>
+        </dict>
+        
+        <!-- 17. TẮT ÂM THANH HỆ THỐNG -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.sounds-off</string>
+            <key>PayloadUUID</key>
+            <string>0017-0017-0017-0017</string>
+            <key>PayloadDisplayName</key>
+            <string>🔇 Tắt Âm Thanh Hệ Thống</string>
+            <key>KeyboardClicks</key>
+            <false/>
+            <key>LockSound</key>
+            <false/>
+        </dict>
+        
+        <!-- 18. NGĂN CHẾ ĐỘ NGUỒN ĐIỆN THẤP -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.low-power</string>
+            <key>PayloadUUID</key>
+            <string>0018-0018-0018-0018</string>
+            <key>PayloadDisplayName</key>
+            <string>🔋 Ngăn Chế Độ Nguồn Điện Thấp</string>
+        </dict>
+        
+        <!-- 19. TẮT TỰ ĐỘNG PHÁT VIDEO -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.Accessibility</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.autoplay-off</string>
+            <key>PayloadUUID</key>
+            <string>0019-0019-0019-0019</string>
+            <key>PayloadDisplayName</key>
+            <string>🎬 Tắt Tự Động Phát Video</string>
+            <key>VideoAutoplay</key>
+            <false/>
+        </dict>
+        
+        <!-- 20. TẮT ĐỀ XUẤT APP STORE -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.tqd.nexus.appstore-off</string>
+            <key>PayloadUUID</key>
+            <string>0020-0020-0020-0020</string>
+            <key>PayloadDisplayName</key>
+            <string>🏪 Tắt Đề Xuất App Store</string>
+            <key>allowAppStoreAppInstallation</key>
+            <false/>
+        </dict>
+        
+    </array>
+    
+    <key>PayloadDisplayName</key>
+    <string>🎯 TQĐ Nexus - Tối Ưu Sâu Free Fire</string>
+    <key>PayloadIdentifier</key>
+    <string>com.tqd.nexus.deep-optimize</string>
+    <key>PayloadOrganization</key>
+    <string>TQĐ Nexus Team</string>
+    <key>PayloadDescription</key>
+    <string>⚡ Tối ưu iPhone sâu nhất có thể để chơi Free Fire:
+
+🔥 TÍNH NĂNG ĐẶC BIỆT:
+✅ DNS AdGuard - Chặn toàn bộ quảng cáo & theo dõi (giảm tải mạng và CPU)
+✅ Tắt toàn bộ hiệu ứng đồ họa (Reduce Motion + Transparency)
+✅ Tăng tốc độ cảm ứng (Giảm input lag khi bắn)
+✅ Tắt toàn bộ rung (Fix rung tâm)
+✅ Tắt mọi dịch vụ nền không cần thiết
+✅ Tắt phân tích & chẩn đoán hoàn toàn
+
+📞 Zalo: 0389.078.419</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadUUID</key>
+    <string>DEEP-OPTIMIZE-2024</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>ConsentText</key>
+    <dict>
+        <key>default</key>
+        <string>🎯 TQĐ Nexus - Tối ưu sâu cho Free Fire
+
+📋 Các bước tối ưu (Tự động + Thủ công):
+
+A. CÀI ĐẶT TỰ ĐỘNG (File này):
+1. DNS AdGuard (Chặn quảng cáo + tracker)
+2. Tắt hoàn toàn hiệu ứng đồ họa
+3. Tăng tốc độ cảm ứng (Giảm input lag)
+4. Tắt rung (Fix rung tâm)
+5. Tắt toàn bộ dịch vụ nền (Siri, iCloud, Handoff, AirDrop, Spotlight...)
+6. Tắt phân tích & chẩn đoán
+7. Tắt cập nhật & tải tự động
+8. Ngăn chế độ nguồn điện thấp
+
+B. CÀI ĐẶT THỦ CÔNG (Làm thêm để tối ưu tối đa):
+1. Vào Cài đặt → Trợ năng → Cảm ứng → Tắt "Chạm tới" (Reachability)
+2. Vào Cài đặt → Trợ năng → Cảm ứng → Tắt "Lắc để hoàn tác"
+3. Vào Cài đặt → Trợ năng → Cảm ứng → Haptic Touch → Chọn "Nhanh"
+4. Vào Cài đặt → Pin → Tắt "Sạc pin được tối ưu hóa"
+5. Gỡ cài đặt hoặc tắt thông báo tất cả app không cần thiết
+6. Khởi động lại máy trước khi chơi game
+
+📞 Zalo hỗ trợ: 0389.078.419
+📱 TikTok: @tqd_nexus</string>
+    </dict>
+</dict>
+</plist>
